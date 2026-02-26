@@ -1,0 +1,15 @@
+{
+  "name": "darkfox",
+  "version": "1.0.0",
+  "description": "Darkfox: navegador web ligero con buscador predeterminado en Google",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/renderer.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.2"
+  }
+}
